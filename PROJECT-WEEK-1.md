@@ -24,3 +24,8 @@
 4. Layout Mats were collected to create the custom Duckietown.
 
 ### 20/05/2020, WEDNESDAY
+1. Changes to the new _**duckeibot_lane_follower**_ were made in order to detect the blue tape.
+
+2. A few changes to the threshold were made in order to reduce the lag between the Duckiebot Camera and my system.
+
+3. Experimenting with the Duckiebot still goes on to figure out the necessary action that may be implemented to the project.
