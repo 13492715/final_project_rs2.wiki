@@ -4,7 +4,7 @@ This Wiki is to record the weekly progress of the project from Week 7 of the Rob
 
 ## INDEX
 
-1. PROJECT WEEK 1 - COURSE WEEK 7
+1. PROJECT WEEK 1 - COURSE WEEK 7 
 2. PROJECT WEEK 2 - COURSE WEEK 8
 3. PROJECT WEEK 3 - COURSE WEEK 9
 4. PROJECT WEEK 4 - COURSE WEEK 10
