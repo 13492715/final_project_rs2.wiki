@@ -1,5 +1,3 @@
-# PROJECT JOURNAL
-
 ## PROJECT WEEK 1: 18/05/2020 - 24/05/2020 (COURSE WEEK 7)
 ### 18/05/2020, MONDAY
 1. I started working on Training the Weights for YOLO Object Detector to detect the AR Tag, which is used to stop the Duckiebot when the AR Tag is detected.
@@ -29,3 +27,6 @@
 2. A few changes to the threshold were made in order to reduce the lag between the Duckiebot Camera and my system.
 
 3. Experimenting with the Duckiebot still goes on to figure out the necessary action that may be implemented to the project.
+
+### 21/05/2020, THURSDAY
+1. A Project Help session was conducted to aid us in the hindrances 
