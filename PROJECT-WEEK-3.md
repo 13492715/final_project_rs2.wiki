@@ -21,6 +21,8 @@
 
 4. Proceeded further with the "Trial & Error" phases for figuring the ideal angular velocity.
 
+5. Collected more Duckietown Mats and Sign Stands for Custom Duckietown.
+
 ### 05/06/2020, FRIDAY
 1. Started facing lag issues with the Duckiebot and YOLO Object Detector.
 
