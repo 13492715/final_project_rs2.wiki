@@ -19,14 +19,18 @@
 
 3. The weights were retrained to decrease the average loss for better detection.
 
-4. Layout Mats were collected to create the custom Duckietown.
+4. Duckietown Mats were collected to create the Custom Duckietown.
 
 ### 20/05/2020, WEDNESDAY
-1. Changes to the new _**duckeibot_lane_follower**_ were made in order to detect the blue tape.
+1. Changes to the new _**duckeibot_lane_follower**_ were made to detect the blue tape.
 
-2. A few changes to the threshold were made in order to reduce the lag between the Duckiebot Camera and my system.
+2. A few changes to the threshold were made to reduce the lag between the Duckiebot Camera and my system.
 
 3. Experimenting with the Duckiebot still goes on to figure out the necessary action that may be implemented to the project.
 
 ### 21/05/2020, THURSDAY
-1. A Project Help session was conducted to aid us in the hindrances 
+1. A Project Help session was conducted to aid us in the hindrances that we have faced so far in the project.
+
+2. I was suggested to use _**ar_tracker_alvar**_ package for the AR Tag detection as this package uses AR Tracking and Pose Determination while simultaneously detecting the tag.
+
+3. I tried using this package by changing the subscriber topic to _**/duckiebot/camera_node/image/rect**_ in the _**ar_tracker_alvar**_ launch file **pr2_indiv.launch**.
